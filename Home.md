@@ -10,6 +10,9 @@ Example usage
 
 ~~~bash
 java -jar blamuvideotool.jar -if reference_image1.yuv -if2 reference_image2.yuv -psnr -w 1920 -h 1080 -f number_of_frames
+
+#sample output
+
 Frame Rate :100
 frame: 0 PSNR: 19.8874122167576
 frame: 1 PSNR: 19.205333886936934
@@ -24,5 +27,4 @@ frame: 9 PSNR: 19.664567746258722
 frame: 10 PSNR: 19.683623044180436
 frame: 11 PSNR: 19.642064789768646
 frame: 12 PSNR: 19.52758549355057
-
 ~~~
