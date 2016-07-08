@@ -5,3 +5,9 @@
 # Features
 
 1. Ability compare the PSNR of frames in YUV format.   
+   
+   Example usage
+
+   ~~~bash
+     java -jar blamuvideotool.jar -if reference_image1.yuv -if2 reference_image2.yuv -psnr -f number_of_frames
+   ~~~
