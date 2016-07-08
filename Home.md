@@ -49,3 +49,15 @@ Example command
 ~~~bash
 java -jar blamuvideotool.jar -if reference_image1.yuv -if2 reference_image2.yuv -image -w 1920 -h 1080 -f number_of_frames -o file_name
 ~~~
+
+## Ability to offset the frames
+
+If two yuv files have an offset following option allows to offset the frame. This will offset the second yuv files from x number of frame.
+
+~~~bash
+java -jar blamuvideotool.jar -if reference_image1.yuv -if2 reference_image2.yuv -psnr -w 1920 -h 1080 -f number_of_frames -offset 10
+~~
+
+## Limitations
+
+This currently only supports YUV420 format. You are welcome to add the functionality
